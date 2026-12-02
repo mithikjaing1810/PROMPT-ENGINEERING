@@ -261,11 +261,13 @@ Manufacturing / Science	Generative design of parts, materials discovery
  
  ### 2. Generative AI Architectures (Transformers)
 
+ 
+ Prompt :  Explain the major architectures used in Generative AI, focusing on Transformer architecture. Describe its components, including encoders, decoders, self-attention mechanisms, multi-head attention, and positional encoding. Compare Transformers with GANs, VAEs, and Diffusion Models using examples and diagrams.
 
  <img width="822" height="373" alt="image" src="https://github.com/user-attachments/assets/e4808d18-f8ce-466d-bd85-76b383531e72" />
 
 
- Prompt :  Explain the major architectures used in Generative AI, focusing on Transformer architecture. Describe its components, including encoders, decoders, self-attention mechanisms, multi-head attention, and positional encoding. Compare Transformers with GANs, VAEs, and Diffusion Models using examples and diagrams.
+
 
  ### Gemini:
   Major Architectures in Generative AI
